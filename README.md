@@ -18,12 +18,12 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
  - [Appendix](#appendix)
 
 ## Open Data portals
-- [Abu Dhabi Open Data Portal (Bayanat)](https://bayanat.ae).
+- [UAE Open Data Portal (Bayanat)](https://bayanat.ae).
 The Bayanat platform serves as the official open data portal for the UAE government. It facilitates the sharing of government data with the public, private sectors, and academia to enhance transparency and decision-making. The platform includes various datasets that may contain information on legal entities operating in Abu Dhabi, promoting economic growth and public service improvement 
 
 - [UAE Statistics Portal](https://uaestat.fcsc.gov.ae/en)
 - [UAE Ministry of Economy eServices](https://www.moec.gov.ae/en/services)
-- [Dubai Pulse](https://www.dubaipulse.gov.ae/registers/category). High-quality verified and structured datasets, legally recognized as reference registers under the Dubai Data Law. Updated regularly by subject matter experts. 
+- [Data Dubai (formerly Dubai Pulse)](https://data.dubai/en/home). High-quality verified and structured datasets, legally recognized as reference registers under the Dubai Data Law. Updated regularly by subject matter experts. 
 
 ### Courts 
 - [Court decisions database](https://uaestat.fcsc.gov.ae/vis?lc=en&fs[0]=FCSC%20-%20Statistical%20Hierarchy%2C0%7CCourt%20Statistics%23SJU_CC%23&pg=0&fc=FCSC%20-%20Statistical%20Hierarchy&snb=4&df[ds]=FCSC-RDS&df[id]=DF_COURT_TYPE&df[ag]=FCSA&df[vs]=1.9.0&pd=2015%2C2020&dq=A..........&ly[cl]=TIME_PERIOD&to[TIME_PERIOD]=false)
